@@ -1,0 +1,16 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com"
+drosera_rpc = "https://relay.hoodi.drosera.io"
+eth_chain_id = 560048
+drosera_address = "0x91cB447BaFc6e0EA0F4Fe056F5a9b1F14bb06e5D"
+
+[traps.proof_of_reserves_risk_trap_hoodi]
+path = "out/ProofOfReservesRiskTrap.sol/ProofOfReservesRiskTrap.json"
+response_contract = "0x28696a881D57BC3Ed88AbE082a82934d8b82E893"
+response_function = "handlePoRRisk(uint8,uint256,uint256,uint256)"
+cooldown_period_blocks = 20
+min_number_of_operators = 1
+max_number_of_operators = 2
+block_sample_size = 4
+private_trap = false
+whitelist = ['0xEd9EDd8586b20524CafA4F568413C504C9B03172']
+address = "0xCeBFf4a7a993d8AC5059D9030Af31D5Fa496A6a3"
